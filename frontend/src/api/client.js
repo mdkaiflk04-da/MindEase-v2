@@ -12,7 +12,7 @@ import axios from "axios";
 // ── CONFIG ─────────────────────────────────────
 // In development: Vite proxy forwards /api → http://localhost:5000
 // In production:  Set VITE_API_URL env variable to your backend URL
-const BASE_URL = import.meta.env.VITE_API_URL || "";
+const BASE_URL = import.meta.env.VITE_API_URL || "https://mindease-v2.onrender.com";
 
 const api = axios.create({
   baseURL: BASE_URL,
